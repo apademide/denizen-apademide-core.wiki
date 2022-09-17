@@ -1,10 +1,9 @@
-# Glossary
 In order to ensure this documention is clear for everyone to read, let's start with some definitions.   
 If you're reading this for the first time, please toggle that menu and read the few concepts explained!
   
 ---
 
-## Naming things
+# Naming things
 
 Denizen already has its own [ObjectTypes](https://meta.denizenscript.com/Docs/ObjectTypes).
 Where applicable, `APADEMIDE CORE` uses it. However, some may differ a little.
@@ -36,7 +35,7 @@ Again, it's obviously not reinventing the wheel. It mainly consists of `<[LIST_O
 
 ---
   
-## Syntax
+# Syntax
 
 The same way as Denizen has ObjectTypes, Denizen has [its own syntax](https://meta.denizenscript.com/Docs/Languages/#command%20syntax).
 And again, where applicable, `APADEMIDE CORE` uses it.
@@ -59,7 +58,7 @@ Very simple, right?
   
 ---
 
-## `APADEMIDE CORE`
+# `APADEMIDE CORE`
 
 As the name implies, this is the heart of this system.
 
@@ -77,7 +76,7 @@ In this documentation, `APADEMIDE CORE` will be mentionned by a few aliases. If 
 
 ---
 
-## `PROCEDURES`
+# `PROCEDURES`
 
 Denizen procedures, but they tried the strange sugar mommy loves.
 
@@ -174,7 +173,7 @@ Two other improvements of that are:
 1. Input types (here `location` and `decimal`) allow some additionnal internal processing. For exemple, the location input could actually be an EntityTag and the conversion to its location would be automatic. For the decimal, assuming it'd be used with an user input, it'd automatically convert comma-decimals to dot-decimals, making 2,5 work as great as 2.5, and same for .5 or 0.5.
 2. The fallback can be different! In a standard procedure, if we injected a task script for validation, we could only have a single fallback for all decimals. Here, each case has its fallback that makes sense!
 
-### How to use it?
+## How to use it?
   
 Now that we have that configured `PROCEDURE`, here's the syntax to use it:
   
