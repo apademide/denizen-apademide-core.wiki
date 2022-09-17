@@ -94,6 +94,8 @@ You may be confused because, yeah, obviously I'd have to create the procedure…
 <details><summary><code>Let's see why!</code></summary>
 <br/>
 
+## Denizen procedures
+
 ```denizenscript
 serverPrefix_location_get_near_entities:
     type: procedure
